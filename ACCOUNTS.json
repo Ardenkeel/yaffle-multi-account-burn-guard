@@ -1,0 +1,41 @@
+{
+  "as_of": "2030-01-09T12:00:00Z",
+  "accounts": [
+    {
+      "id": "claude-a",
+      "app": "Claude Code",
+      "weekly_reset": "2030-01-13T00:00:00Z",
+      "weekly_used_pct": 53,
+      "short_window": {"hours": 5, "reset": "2030-01-09T13:00:00Z", "used_pct": 35},
+      "cost_rank": 3,
+      "model_rank": 3
+    },
+    {
+      "id": "claude-b",
+      "app": "Claude Code",
+      "weekly_reset": "2030-01-11T12:00:00Z",
+      "weekly_used_pct": 40,
+      "short_window": {"hours": 5, "reset": "2030-01-09T14:00:00Z", "used_pct": 25},
+      "cost_rank": 3,
+      "model_rank": 3
+    },
+    {
+      "id": "codex-a",
+      "app": "Codex",
+      "weekly_reset": "2030-01-12T12:00:00Z",
+      "weekly_used_pct": 42,
+      "short_window": {"hours": 5, "reset": "2030-01-09T14:30:00Z", "used_pct": 55},
+      "cost_rank": 2,
+      "model_rank": 2
+    },
+    {
+      "id": "gemini-a",
+      "app": "Gemini",
+      "weekly_reset": "2030-01-10T00:00:00Z",
+      "weekly_used_pct": 92,
+      "short_window": null,
+      "cost_rank": 1,
+      "model_rank": 1
+    }
+  ]
+}
