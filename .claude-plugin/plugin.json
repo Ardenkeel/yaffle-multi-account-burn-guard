@@ -1,0 +1,9 @@
+{
+  "name": "multi-account-burn-guard",
+  "description": "Project usage at each account's reset and choose where to run one queued task using a local ledger.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ardenkeel"
+  },
+  "license": "MIT"
+}

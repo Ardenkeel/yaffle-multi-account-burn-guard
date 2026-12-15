@@ -1,0 +1,14 @@
+{
+  "name": "ardenkeel-multi-account-burn-guard",
+  "description": "Multi-account Burn Guard for Claude Code.",
+  "owner": {
+    "name": "Ardenkeel"
+  },
+  "plugins": [
+    {
+      "name": "multi-account-burn-guard",
+      "description": "Plan queued work around account usage and reset times.",
+      "source": "./"
+    }
+  ]
+}
