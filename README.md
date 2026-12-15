@@ -6,7 +6,7 @@ Multi-account Burn Guard helps you plan queued work around each AI account's usa
 
 **After.** The demo projects the first Claude account to reach 106.0% at its reset and recommends moving the queued task to the second Claude account. For the same item marked as bulk work, it recommends the lowest-cost eligible account in the example.
 
-Not affiliated with Anthropic or OpenAI
+Not affiliated with Anthropic, OpenAI or Google.
 
 ## Install
 
